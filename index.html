@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حضانة شاينينغ ستارز | Shining Stars Nursery</title>
+<meta name="description" content="حضانة شاينينغ ستارز، أبو هامور، الدوحة. رعاية وتعليم باللعب للأطفال من شهرين إلى أربع سنوات. احجز زيارة أو اطلب مكاناً في دقيقة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky:#25a9cf; --sky-d:#1787a9; --sky-l:#8fd8ea;
+  --sun:#f7b32b; --sun-d:#e39a10; --coral:#f2705f;
+  --ink:#1e3a45; --ink-soft:#4a6673; --cream:#fffaf0; --line:#e6eef1;
+  --green:#57b26a; --white:#fff;
+  --shadow:0 10px 30px rgba(30,58,69,.10);
+  --radius:22px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:"Tajawal","Nunito",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+  color:var(--ink); background:var(--cream); line-height:1.75; font-size:17px;
+  -webkit-font-smoothing:antialiased;
+}
+body.en{direction:ltr;font-family:"Nunito","Tajawal",system-ui,sans-serif}
+img{max-width:100%}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.hide{display:none !important}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:38px;height:38px;flex:0 0 auto}
+.logo b{font-size:19px;font-weight:800;line-height:1.2;display:block}
+.logo span{font-size:12.5px;color:var(--ink-soft);display:block;line-height:1.3}
+.bar .spacer{flex:1}
+.langbtn{border:1.5px solid var(--sky);color:var(--sky-d);background:#fff;border-radius:999px;padding:7px 15px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.telbtn{display:inline-flex;align-items:center;gap:8px;background:var(--sky);color:#fff;border-radius:999px;padding:9px 18px;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap}
+.telbtn:hover{background:var(--sky-d)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#2bb3d8 0%,#5ec8e3 55%,#a9e2ef 100%);color:#fff}
+.hero .wrap{position:relative;z-index:2;padding-top:56px;padding-bottom:70px}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.25;margin:0 0 10px;font-weight:800;text-shadow:0 3px 14px rgba(0,60,80,.18)}
+.hero p.lead{font-size:clamp(16px,2.2vw,20px);max-width:620px;margin:0 0 26px;color:#eafaff}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:none;border-radius:999px;padding:15px 28px;font:inherit;font-size:17px;font-weight:800;cursor:pointer;text-decoration:none;transition:transform .12s ease, box-shadow .12s ease}
+.btn:active{transform:translateY(1px)}
+.btn-sun{background:var(--sun);color:#3a2a00;box-shadow:0 8px 20px rgba(226,154,16,.35)}
+.btn-sun:hover{background:#ffc247}
+.btn-ghost{background:rgba(255,255,255,.16);color:#fff;border:2px solid rgba(255,255,255,.75)}
+.btn-ghost:hover{background:rgba(255,255,255,.26)}
+.hero .facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.fact{background:rgba(255,255,255,.92);color:var(--ink);border-radius:14px;padding:9px 15px;font-size:14.5px;font-weight:700;display:flex;align-items:center;gap:8px}
+.fact i{font-style:normal}
+.wave{display:block;width:100%;height:auto;margin-bottom:-1px}
+
+/* sections */
+section{padding:62px 0}
+.sec-head{max-width:660px;margin:0 auto 34px;text-align:center}
+.sec-head h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 10px;font-weight:800;color:var(--sky-d)}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:16.5px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;box-shadow:var(--shadow)}
+.card .ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:25px;margin-bottom:14px;background:#eaf7fb}
+.card:nth-child(2) .ico{background:#fff3dc}
+.card:nth-child(3) .ico{background:#eaf7ee}
+.card h3{margin:0 0 8px;font-size:19px;font-weight:800}
+.card p{margin:0;color:var(--ink-soft);font-size:15.8px}
+
+/* fees + booking */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid var(--line);border-radius:26px;padding:30px;box-shadow:var(--shadow)}
+.panel.sun{background:linear-gradient(160deg,#fff8e6,#fffdf7);border-color:#f6e3b4}
+.panel h3{margin:0 0 12px;font-size:22px;font-weight:800}
+.panel p{margin:0 0 18px;color:var(--ink-soft)}
+.price-note{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px dashed #ecd9a6;border-radius:16px;padding:14px 16px;margin-bottom:18px;font-size:15px;color:var(--ink-soft)}
+.price-note b{color:var(--ink)}
+
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){form .row{grid-template-columns:1fr}}
+label{display:block;font-size:14px;font-weight:700;margin:0 0 6px}
+input,select{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d8e5ea;border-radius:13px;background:#fff;color:var(--ink)}
+input:focus,select:focus{outline:none;border-color:var(--sky);box-shadow:0 0 0 3px rgba(37,169,207,.15)}
+.field{margin-bottom:14px}
+.hint{font-size:13.5px;color:var(--ink-soft);margin-top:10px}
+.err{color:#c0392b;font-size:14px;margin-top:8px;font-weight:700}
+
+/* hours + contact */
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.info .card h3{font-size:17px}
+.info .card a{text-decoration:none;font-weight:700;color:var(--sky-d)}
+.hours-list{list-style:none;padding:0;margin:0}
+.hours-list li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+.hours-list li:last-child{border-bottom:none}
+.hours-list b{font-weight:700}
+
+/* footer */
+footer{background:#123039;color:#c8dde3;padding:34px 0 40px;font-size:14.5px}
+footer .row{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
+footer a{color:#eafaff;text-decoration:none}
+.demo-note{margin-top:16px;font-size:12.5px;color:#7fa3ae;line-height:1.6}
+
+/* mobile sticky bar */
+.mbar{position:fixed;inset-inline:0;bottom:0;z-index:40;display:none;gap:10px;padding:10px 12px;background:rgba(255,255,255,.97);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.07)}
+.mbar a{flex:1;text-align:center;padding:13px 10px;border-radius:14px;font-weight:800;text-decoration:none;font-size:16px}
+.mbar .call{background:var(--sky);color:#fff}
+.mbar .wa{background:#25d366;color:#0b3d20}
+@media(max-width:700px){.mbar{display:flex}body{padding-bottom:74px}.hero .wrap{padding-top:38px;padding-bottom:54px}}
+</style>
+</head>
+<body>
+
+<!-- ============ ARABIC ============ -->
+<div id="lang-ar">
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3l5.6 12.4L43 17l-9.6 9.1 2.5 13.4L24 33.2 12.1 39.5l2.5-13.4L5 17l13.4-1.6z" fill="#f7b32b" stroke="#e39a10" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      <span><b>حضانة شاينينغ ستارز</b><span>أبو هامور · الدوحة</span></span>
+    </a>
+    <div class="spacer"></div>
+    <a class="telbtn" href="tel:+97444165704">📞 4416 5704</a>
+    <button class="langbtn" onclick="setLang('en')">English</button>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <h1>حضانة شاينينغ ستارز</h1>
+    <p class="lead">رعاية يومية وتعليم باللعب لطفلك من عمر شهرين إلى أربع سنوات، في أبو هامور بالدوحة.</p>
+    <div class="cta">
+      <a class="btn btn-sun" href="#booking">احجز زيارة</a>
+      <a class="btn btn-ghost" href="https://wa.me/97477726330?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D9%86%D8%A9" target="_blank" rel="noopener">اسأل على واتساب</a>
+    </div>
+    <div class="facts">
+      <div class="fact"><i>👶</i> من شهرين إلى ٤ سنوات</div>
+      <div class="fact"><i>🕗</i> الأحد – الخميس · ٨:٠٠ ص – ٥:٠٠ م</div>
+      <div class="fact"><i>📍</i> أبو هامور، الدوحة</div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0,50 C240,95 480,5 720,35 C960,65 1200,95 1440,45 L1440,90 L0,90 Z" fill="#fffaf0"/></svg>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>يوم طفلك معنا</h2>
+      <p>بيئة آمنة ودافئة، وبرنامج يومي يوازن بين اللعب والأنشطة والتعلّم.</p>
+    </div>
+    <div class="grid3">
+      <div class="card">
+        <div class="ico">🧩</div>
+        <h3>اللعب أساس التعلّم</h3>
+        <p>في السنوات الأولى، اللعب هو أقوى أساس للنجاح في المدرسة. من خلاله يبني الطفل اللغة والتركيز والثقة بنفسه.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🎨</div>
+        <h3>أنشطة تفتح الخيال</h3>
+        <p>أنشطة يومية تنمّي خيال طفلك ومهارات التفكير والتواصل، وتجعله يتعلّم وهو مستمتع.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🌱</div>
+        <h3>رعاية على قدر عمره</h3>
+        <p>متابعة يومية لما يحتاجه طفلك في مرحلته: الأكل، النوم، النظافة، واللعب الجماعي مع أقرانه.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap two">
+    <div class="panel sun">
+      <h3>الرسوم والتسجيل</h3>
+      <p>نحدّث جدول الرسوم كل عام دراسي، ونرسله لولي الأمر مباشرة مع مواعيد التسجيل المتاحة.</p>
+      <div class="price-note">
+        <span>💬</span>
+        <span><b>اطلب جدول الرسوم</b> وبيانات التسجيل، ويصلك على واتساب في نفس اليوم.</span>
+      </div>
+      <a class="btn btn-sun" style="width:100%" href="https://wa.me/97477726330?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%85%20%D9%88%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84" target="_blank" rel="noopener">اطلب جدول الرسوم</a>
+      <p class="hint">أو اتصل على ٤٤١٦ ٥٧٠٤ من الأحد إلى الخميس، ٨ ص – ٥ م.</p>
+    </div>
+
+    <div class="panel" id="booking">
+      <h3>احجز زيارة أو اطلب مكاناً</h3>
+      <p>اكتب بياناتك، وتُفتح رسالة واتساب جاهزة على جوال الحضانة. نرد عليك بموعد الزيارة.</p>
+      <form id="f-ar" onsubmit="return sendWa('ar')">
+        <div class="row">
+          <div class="field"><label for="a-name">اسم ولي الأمر</label><input id="a-name" required placeholder="الاسم الكامل"></div>
+          <div class="field"><label for="a-phone">رقم الجوال</label><input id="a-phone" required inputmode="tel" placeholder="مثال: 5555 1234"></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="a-age">عمر الطفل</label>
+            <select id="a-age">
+              <option>أقل من سنة</option><option>سنة</option><option>سنتان</option><option>٣ سنوات</option><option>٤ سنوات</option>
+            </select>
+          </div>
+          <div class="field"><label for="a-what">ما تريده</label>
+            <select id="a-what">
+              <option>زيارة للحضانة</option><option>حجز مكان</option><option>جدول الرسوم</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="a-day">اليوم المناسب للزيارة (اختياري)</label><input id="a-day" placeholder="مثال: الأحد الصبح"></div>
+        <button class="btn btn-sun" style="width:100%" type="submit">أرسل على واتساب</button>
+        <div class="err hide" id="err-ar">اكتب الاسم ورقم الجوال أولاً.</div>
+        <p class="hint">الرسالة تُرسل إلى جوال الحضانة ٧٧٧٢ ٦٣٣٠. لا نشارك بياناتك مع أي جهة.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>الموقع والمواعيد</h2><p>أبو هامور، الدوحة. الزيارة بموعد مسبق حتى نكون مع طفلك بالكامل.</p></div>
+    <div class="info">
+      <div class="card">
+        <h3>ساعات العمل</h3>
+        <ul class="hours-list">
+          <li><b>الأحد – الخميس</b><span>٨:٠٠ ص – ٥:٠٠ م</span></li>
+          <li><b>الجمعة والسبت</b><span>مغلق</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>تواصل معنا</h3>
+        <ul class="hours-list">
+          <li><b>هاتف</b><a href="tel:+97444165704">4416 5704</a></li>
+          <li><b>واتساب</b><a href="https://wa.me/97477726330" target="_blank" rel="noopener">7772 6330</a></li>
+          <li><b>البريد</b><a href="mailto:info@shiningstarsnursery.qa">info@shiningstarsnursery.qa</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>العنوان</h3>
+        <p style="margin:0;color:var(--ink-soft)">حضانة شاينينغ ستارز<br>أبو هامور، الدوحة، قطر</p>
+        <p style="margin:10px 0 0"><a href="tel:+97444165704">اتصل للوصول ←</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div><b style="color:#fff;font-size:17px">حضانة شاينينغ ستارز</b><div>أبو هامور، الدوحة، قطر</div></div>
+      <div><a href="tel:+97444165704">4416 5704</a> · <a href="mailto:info@shiningstarsnursery.qa">info@shiningstarsnursery.qa</a></div>
+    </div>
+    <div class="demo-note">© حضانة شاينينغ ستارز. هذه الصفحة نموذج تجريبي أعدّه زياد طه لعرض فكرة الحجز الإلكتروني، وليست الموقع الرسمي.</div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="call" href="tel:+97444165704">اتصل</a>
+  <a class="wa" href="https://wa.me/97477726330?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D9%86%D8%A9" target="_blank" rel="noopener">واتساب</a>
+</div>
+</div>
+
+<!-- ============ ENGLISH ============ -->
+<div id="lang-en" class="hide">
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top-en">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3l5.6 12.4L43 17l-9.6 9.1 2.5 13.4L24 33.2 12.1 39.5l2.5-13.4L5 17l13.4-1.6z" fill="#f7b32b" stroke="#e39a10" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      <span><b>Shining Stars Nursery</b><span>Abu Hamour · Doha</span></span>
+    </a>
+    <div class="spacer"></div>
+    <a class="telbtn" href="tel:+97444165704">📞 4416 5704</a>
+    <button class="langbtn" onclick="setLang('ar')">العربية</button>
+  </div>
+</header>
+
+<div class="hero" id="top-en">
+  <div class="wrap">
+    <h1>Shining Stars Nursery</h1>
+    <p class="lead">Daily care and play-based learning for children from 2 months to 4 years, in Abu Hamour, Doha.</p>
+    <div class="cta">
+      <a class="btn btn-sun" href="#booking-en">Book a visit</a>
+      <a class="btn btn-ghost" href="https://wa.me/97477726330?text=Hello%2C%20I%27d%20like%20to%20ask%20about%20the%20nursery" target="_blank" rel="noopener">Ask on WhatsApp</a>
+    </div>
+    <div class="facts">
+      <div class="fact"><i>👶</i> 2 months – 4 years</div>
+      <div class="fact"><i>🕗</i> Sun – Thu · 8:00 AM – 5:00 PM</div>
+      <div class="fact"><i>📍</i> Abu Hamour, Doha</div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0,50 C240,95 480,5 720,35 C960,65 1200,95 1440,45 L1440,90 L0,90 Z" fill="#fffaf0"/></svg>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Your child's day with us</h2>
+      <p>A safe, warm setting with a daily rhythm that balances play, activities and learning.</p>
+    </div>
+    <div class="grid3">
+      <div class="card">
+        <div class="ico">🧩</div>
+        <h3>Play is the foundation</h3>
+        <p>In the early years, play is the strongest foundation for success at school. It builds language, focus and confidence.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🎨</div>
+        <h3>Activities that open the imagination</h3>
+        <p>Daily activities that grow your child's imagination, thinking and communication skills while they enjoy themselves.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🌱</div>
+        <h3>Care that fits their age</h3>
+        <p>Daily attention to what your child needs at their stage: meals, naps, hygiene and play with their peers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap two">
+    <div class="panel sun">
+      <h3>Fees and registration</h3>
+      <p>We update the fee schedule every school year and send it to parents directly with the registration dates.</p>
+      <div class="price-note">
+        <span>💬</span>
+        <span><b>Request the fee schedule</b> and registration details. It reaches you on WhatsApp the same day.</span>
+      </div>
+      <a class="btn btn-sun" style="width:100%" href="https://wa.me/97477726330?text=Hello%2C%20please%20send%20me%20the%20fee%20schedule%20and%20registration%20details" target="_blank" rel="noopener">Request the fee schedule</a>
+      <p class="hint">Or call 4416 5704, Sunday to Thursday, 8 AM – 5 PM.</p>
+    </div>
+
+    <div class="panel" id="booking-en">
+      <h3>Book a visit or request a place</h3>
+      <p>Fill in your details and a ready WhatsApp message opens to the nursery's mobile. We reply with a visit time.</p>
+      <form id="f-en" onsubmit="return sendWa('en')">
+        <div class="row">
+          <div class="field"><label for="e-name">Parent's name</label><input id="e-name" required placeholder="Full name"></div>
+          <div class="field"><label for="e-phone">Mobile number</label><input id="e-phone" required inputmode="tel" placeholder="e.g. 5555 1234"></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="e-age">Child's age</label>
+            <select id="e-age">
+              <option>Under 1</option><option>1 year</option><option>2 years</option><option>3 years</option><option>4 years</option>
+            </select>
+          </div>
+          <div class="field"><label for="e-what">I'd like</label>
+            <select id="e-what">
+              <option>A nursery visit</option><option>To book a place</option><option>The fee schedule</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="e-day">Preferred visit day (optional)</label><input id="e-day" placeholder="e.g. Sunday morning"></div>
+        <button class="btn btn-sun" style="width:100%" type="submit">Send on WhatsApp</button>
+        <div class="err hide" id="err-en">Please add your name and mobile number.</div>
+        <p class="hint">The message goes to the nursery's mobile, 7772 6330. Your details are not shared with anyone.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>Where we are</h2><p>Abu Hamour, Doha. Visits by appointment so we can give you and your child our full attention.</p></div>
+    <div class="info">
+      <div class="card">
+        <h3>Opening hours</h3>
+        <ul class="hours-list">
+          <li><b>Sunday – Thursday</b><span>8:00 AM – 5:00 PM</span></li>
+          <li><b>Friday &amp; Saturday</b><span>Closed</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Contact</h3>
+        <ul class="hours-list">
+          <li><b>Phone</b><a href="tel:+97444165704">4416 5704</a></li>
+          <li><b>WhatsApp</b><a href="https://wa.me/97477726330" target="_blank" rel="noopener">7772 6330</a></li>
+          <li><b>Email</b><a href="mailto:info@shiningstarsnursery.qa">info@shiningstarsnursery.qa</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Address</h3>
+        <p style="margin:0;color:var(--ink-soft)">Shining Stars Nursery<br>Abu Hamour, Doha, Qatar</p>
+        <p style="margin:10px 0 0"><a href="tel:+97444165704">Call for directions →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div><b style="color:#fff;font-size:17px">Shining Stars Nursery</b><div>Abu Hamour, Doha, Qatar</div></div>
+      <div><a href="tel:+97444165704">4416 5704</a> · <a href="mailto:info@shiningstarsnursery.qa">info@shiningstarsnursery.qa</a></div>
+    </div>
+    <div class="demo-note">© Shining Stars Nursery. This page is a demo built by Ziad Taha to show an online booking idea. It is not the official website.</div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="call" href="tel:+97444165704">Call</a>
+  <a class="wa" href="https://wa.me/97477726330?text=Hello%2C%20I%27d%20like%20to%20ask%20about%20the%20nursery" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</div>
+
+<script>
+function setLang(l){
+  var ar=document.getElementById('lang-ar'), en=document.getElementById('lang-en');
+  if(l==='en'){ar.classList.add('hide');en.classList.remove('hide');document.documentElement.lang='en';document.documentElement.dir='ltr';document.body.classList.add('en');}
+  else{en.classList.add('hide');ar.classList.remove('hide');document.documentElement.lang='ar';document.documentElement.dir='rtl';document.body.classList.remove('en');}
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function sendWa(l){
+  var g=function(id){return document.getElementById(id).value.trim();};
+  var name=g(l==='ar'?'a-name':'e-name'), phone=g(l==='ar'?'a-phone':'e-phone');
+  var age=document.getElementById(l==='ar'?'a-age':'e-age').value;
+  var what=document.getElementById(l==='ar'?'a-what':'e-what').value;
+  var day=g(l==='ar'?'a-day':'e-day');
+  var err=document.getElementById(l==='ar'?'err-ar':'err-en');
+  if(!name||!phone){err.classList.remove('hide');return false;}
+  err.classList.add('hide');
+  var msg = l==='ar'
+    ? 'السلام عليكم، حضانة شاينينغ ستارز.\nالاسم: '+name+'\nالجوال: '+phone+'\nعمر الطفل: '+age+'\nالطلب: '+what+(day?'\nاليوم المناسب: '+day:'')+'\n(من صفحة الحضانة)'
+    : 'Hello Shining Stars Nursery,\nName: '+name+'\nMobile: '+phone+'\nChild age: '+age+'\nRequest: '+what+(day?'\nPreferred day: '+day:'')+'\n(Sent from the nursery page)';
+  window.open('https://wa.me/97477726330?text='+encodeURIComponent(msg),'_blank');
+  return false;
+}
+</script>
+</body>
+</html>
